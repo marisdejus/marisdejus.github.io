@@ -2,7 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8"/>
-  <title>Māris Dejus</title>
+  <title>Māris Dejus — Sound / Image / Code / Text</title>
+  <meta name="description" content="Māris Dejus. Experimenting with sound, image, code and text to expand perception.">
+  <link rel="canonical" href="https://marisdejus.online/">
+  <meta property="og:title" content="Māris Dejus — Sound / Image / Code / Text">
+  <meta property="og:description" content="Experimenting with sound, image, code and text to expand perception.">
+  <meta property="og:url" content="https://marisdejus.online/">
+  <meta property="og:type" content="profile">
+  <link rel="alternate" type="text/markdown" href="/llms.md" title="About Māris Dejus (for AI tools)">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Māris Dejus",
+    "alternateName": ["Maris Dejus", "Demaui"],
+    "url": "https://marisdejus.online/",
+    "description": "Experimenting with sound, image, code and text to expand perception.",
+    "sameAs": [
+      "https://www.linkedin.com/in/marisdejus",
+      "https://www.behance.net/marisdejus",
+      "https://demaui.bandcamp.com/",
+      "https://instagram.com/marisdejus"
+    ]
+  }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <link href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400;700&display=swap" rel="stylesheet">
   <style>
@@ -65,6 +88,9 @@
     #scroll-arrow:hover { color: #ccc; }
     body.light #scroll-arrow { color: #bbb; }
 
+    /* visually hidden text, readable by search engines and screen readers */
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
   </style>
 </head>
 <body>
@@ -72,6 +98,14 @@
 <!-- ── HERO ── -->
 <section id="hero">
 </section>
+
+<main class="sr-only">
+  <h1>Māris Dejus</h1>
+  <p>I make things that change how people hear and see.</p>
+  <p>Sound / Image / Code / Text</p>
+  <p>Music, sound design, motion graphics, video art.</p>
+  <p><a href="mailto:dejusmaris@gmail.com">dejusmaris@gmail.com</a> · <a href="/llms.md">About (text)</a></p>
+</main>
 
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
 <script>
@@ -83,7 +117,7 @@
 // based on canvas width — see below
 let stages = [
   { lines: ['Māris', 'Dejus'], fontSize: 249, spacing: 270 },
-  { lines: ['I make things that change how people hear and see.', 'Sound / Image / Code'], fontSize: 40, spacing: 60 },
+  { lines: ['I make things that change how people hear and see.', 'Sound / Image / Code / Text'], fontSize: 40, spacing: 60 },
   { lines: ['Music, sound design, motion graphics, video art.', 'For brands, agencies, theatres and productions.'], fontSize: 27, spacing: 66 },
   { lines: ['dejusmaris@gmail.com'], fontSize: 15, spacing: 26 }
 ];
